@@ -1,0 +1,38 @@
+<nav class="bg-gradient-to-r from-slate-900 via-gray-800 to-slate-900 text-white px-8 py-4 flex justify-between items-center shadow-xl">
+
+  <ul class="flex gap-8 items-center text-sm font-medium">
+
+    <li>
+      <a routerLink="" routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }"
+         class="relative px-2 py-1 transition duration-300 hover:text-amber-400">
+        Home
+      </a>
+    </li>
+
+    <li>
+      <a routerLink="product" routerLinkActive="active"
+         class="relative px-2 py-1 transition duration-300 hover:text-amber-400">
+        Products
+      </a>
+    </li>
+
+    <li>
+      <a routerLink="electronics" routerLinkActive="active"
+         class="relative px-2 py-1 transition duration-300 hover:text-amber-400">
+        Electronics
+      </a>
+    </li>
+
+    <li>
+      <a routerLink="about" routerLinkActive="active"
+         class="relative px-2 py-1 transition duration-300 hover:text-amber-400">
+        About
+      </a>
+    </li>
+
+  </ul>
+
+</nav>
+
+<router-outlet></router-outlet>
