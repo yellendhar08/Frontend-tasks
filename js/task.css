@@ -1,0 +1,56 @@
+body{
+    background-color: beige;
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    color: green;
+    /* margin: auto; */
+}
+section{
+    height: 50vh;
+    width: 30%;
+    border: 2px, solid purple;
+
+    /* text-align: center; */
+    margin: auto;
+    padding: 100px;
+    background-color: green;
+    border-radius: 5%;
+}
+
+li{
+    color: white;
+    font-size: larger;
+    font-family:'Courier New', Courier, monospace;
+    /* list-style: none; */
+    
+    
+}
+input{
+    margin-left: 30px;
+    padding: 10px;
+    border-radius: 8px;
+    width: 50%;
+
+}
+#btn{
+    padding: 10px;
+    border-radius: 8px; 
+    width: 20%;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.delete-btn{
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 5px; 
+}
+.complete-btn{
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 5px; 
+}
+ol{
+    padding-left: 50px;
+    margin: 30px auto;
+    margin-left: 50px;
+}

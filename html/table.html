@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Applicant Form</title>
+</head>
+<body>
+
+<form>
+
+    <fieldset style="width: 500px; border: 2px solid black;">
+        <legend><b><h1>Applicant Details</h1></b></legend>
+
+        <table cellpadding="8">
+
+            <tr>
+                <td><label for="fname">First Name:</label></td>
+                <td>
+                    <input type="text" id="fname" name="firstname"
+                           placeholder="Enter first name"
+                           required
+                           pattern="[A-Za-z]{2,}"
+                           title="Only letters, minimum 2 characters">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="lname">Last Name:</label></td>
+                <td>
+                    <input type="text" id="lname" name="lastname"
+                           placeholder="Enter last name"
+                           required
+                           pattern="[A-Za-z]{2,}"
+                           title="Only letters, minimum 2 characters">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td>
+                    <input type="email" id="email" name="email"
+                           placeholder="example@gmail.com"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Gender:</label></td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="contact">Contact:</label></td>
+                <td>
+                    <input type="tel" id="contact" name="contact"
+                           placeholder="10-digit mobile number"
+                           required
+                           pattern="[0-9]{10}"
+                           title="Enter exactly 10 digits">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="file">Qualification:</label></td>
+                <td>
+                    <input type="file" id="file" name="qualification" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="date">Joining Date:</label></td>
+                <td>
+                    <input type="date" id="date" name="joiningdate" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Skills:</label></td>
+                <td>
+                    <input type="checkbox" id="js" name="skills">
+                    <label for="js">JavaScript</label>
+
+                    <input type="checkbox" id="java" name="skills">
+                    <label for="java">Java</label><br><br>
+
+                    <input type="checkbox" id="react" name="skills">
+                    <label for="react">React</label>
+
+                    <input type="checkbox" id="express" name="skills">
+                    <label for="express">Express</label><br><br>
+
+                    <input type="checkbox" id="python" name="skills">
+                    <label for="python">Python</label>
+
+                    <input type="checkbox" id="sql" name="skills">
+                    <label for="sql">SQL</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="exp">Year of Experience:</label></td>
+                <td>
+                    <input type="range" id="exp" name="experience" min="0" max="10">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="location">Work Location:</label></td>
+                <td>
+                    <select id="location" name="location" required>
+                        <option value="">--Select--</option>
+                        <option selected>Hyderabad</option>
+                        <option>Bangalore</option>
+                        <option>Chennai</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="address">Address:</label></td>
+                <td>
+                    <textarea id="address" name="address"
+                              placeholder="Enter your address"
+                              required></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+
+        </table>
+    </fieldset>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    height: 70px;
+    background-color: purple;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#container div {
+    width: 200px;
+    text-align: center;
+}
+
+#container p {
+    font-size: 14px;
+    margin-top: 8px;
+    padding: 0 5px;
+}
+
+ul {
+    display: flex;
+    gap: 60px;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: wheat;
+    font-size: 18px;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+
+#container img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}

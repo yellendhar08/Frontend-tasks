@@ -1,0 +1,27 @@
+p{
+    font-size: 20px;
+    height: 80%;
+    width: 100%;
+    margin: auto;
+    border: 5px solid orangered;
+}
+
+img{
+    height: 400px;
+    width: 400px;
+    border: 5px solid purple;
+    border-radius: 50%;
+    margin: auto;
+}
+
+#container{
+    border: 5px solid black;
+    height: 75%;
+    width: 75%;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+section{
+    margin: auto;
+}

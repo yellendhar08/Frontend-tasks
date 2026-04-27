@@ -1,0 +1,23 @@
+body {
+    margin: 40px;
+}
+
+h1 + ul li {
+    color: orange;
+}
+
+ul > li > ul > li {
+    color: black;
+}
+
+h1 + ul > li:last-child {
+    color: teal;
+}
+
+h1+ul +h1+ ul+h1+ul > li {
+    color: green;
+}
+
+h1 + ul + h1 + ul + h1 + ul > li:nth-child(3) > ul > li {
+    color: red;
+}

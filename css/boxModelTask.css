@@ -1,0 +1,51 @@
+#container{
+    height: 500px;
+    width: 500px;
+    margin: auto;
+    border: 5px solid green;
+    padding-top: 25px;
+    padding-bottom: 55px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+
+p{
+    margin: auto;
+    border: 5px solid blue;
+
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 30px;
+    padding-right: 45px;
+
+    border-top-left-radius: 20px;
+    border-top-right-radius: 100px;
+    border-bottom-left-radius: 40px;
+
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+
+    border-left-width: 15px;
+
+}
+#image{
+    margin: auto;
+    height: 500px;
+    width: 500px;
+}
+
+img{
+    margin: auto;
+
+    border: 5px solid red;
+
+    border-radius: 50%;
+
+    /* border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+    border-bottom-left-radius: 200px;
+    border-bottom-right-radius: 100px; */
+}
